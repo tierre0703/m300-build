@@ -1034,7 +1034,7 @@ define(function (require, b) {
             return false;
         }
 
-        if (!j.charnum(b[0].passwd) || b[0].passwd == "" || b[0].passwd.indexOf(" ") > -1) {
+        if (b[0].passwd == "" || b[0].passwd.indexOf(" ") > -1) {
             h.ErrorTip(tip_num++, auth_password + format_tips);
             return false;
         }
@@ -1082,7 +1082,7 @@ define(function (require, b) {
             b[0].num = parseInt(d('#code_num').val());
         }
         b[0].passwd = d('#code_password').val();
-        if (!j.charnum(b[0].passwd) || b[0].passwd == "" || b[0].passwd.indexOf(" ") > -1) {
+        if (b[0].passwd == "" || b[0].passwd.indexOf(" ") > -1) {
             h.ErrorTip(tip_num++, auth_password + format_tips);
             return false;
         }
